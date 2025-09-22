@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>B1 Vocabulary Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .question {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .question h3 {
+      margin-top: 0;
+    }
+    .options label {
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>B1 Vocabulary Test – Questions 1 to 15</h1>
+
+  <div class="question"><h3>1. What does the word "avoid" mean?</h3>
+    <label><input type="radio" name="q1"> To enjoy something</label>
+    <label><input type="radio" name="q1"> To stay away from something</label>
+    <label><input type="radio" name="q1"> To fix something</label>
+    <label><input type="radio" name="q1"> To look for something</label>
+  </div>
+
+  <div class="question"><h3>2. Which word means "to make something better"?</h3>
+    <label><input type="radio" name="q2"> Improve</label>
+    <label><input type="radio" name="q2"> Ignore</label>
+    <label><input type="radio" name="q2"> Imagine</label>
+    <label><input type="radio" name="q2"> Include</label>
+  </div>
+
+  <div class="question"><h3>3. What is the meaning of "borrow"?</h3>
+    <label><input type="radio" name="q3"> To take something for a short time</label>
+    <label><input type="radio" name="q3"> To buy something</label>
+    <label><input type="radio" name="q3"> To give something permanently</label>
+    <label><input type="radio" name="q3"> To lose something</label>
+  </div>
+
+  <div class="question"><h3>4. Which word means "not expensive"?</h3>
+    <label><input type="radio" name="q4"> Heavy</label>
+    <label><input type="radio" name="q4"> Tall</label>
+    <label><input type="radio" name="q4"> Rare</label>
+    <label><input type="radio" name="q4"> Cheap</label>
+  </div>
+
+  <div class="question"><h3>5. What does "decide" mean?</h3>
+    <label><input type="radio" name="q5"> To think about something</label>
+    <label><input type="radio" name="q5"> To forget something</label>
+    <label><input type="radio" name="q5"> To explain something</label>
+    <label><input type="radio" name="q5"> To make a choice</label>
+  </div>
+
+  <div class="question"><h3>6. Which word means "to say no to something"?</h3>
+    <label><input type="radio" name="q6"> Offer</label>
+    <label><input type="radio" name="q6"> Accept</label>
+    <label><input type="radio" name="q6"> Suggest</label>
+    <label><input type="radio" name="q6"> Refuse</label>
+  </div>
+
+  <div class="question"><h3>7. What does "friendly" mean?</h3>
+    <label><input type="radio" name="q7"> Busy</label>
+    <label><input type="radio" name="q7"> Angry</label>
+    <label><input type="radio" name="q7"> Kind and pleasant</label>
+    <label><input type="radio" name="q7"> Sad</label>
+  </div>
+
+  <div class="question"><h3>8. Which word means "to make someone laugh"?</h3>
+    <label><input type="radio" name="q8"> Confuse</label>
+    <label><input type="radio" name="q8"> Cry</label>
+    <label><input type="radio" name="q8"> Annoy</label>
+    <label><input type="radio" name="q8"> Entertain</label>
+  </div>
+
+  <div class="question"><h3>9. What does "dangerous" mean?</h3>
+    <label><input type="radio" name="q9"> Helpful</label>
+    <label><input type="radio" name="q9"> Safe</label>
+    <label><input type="radio" name="q9"> Risky or harmful</label>
+    <label><input type="radio" name="q9"> Exciting</label>
+  </div>
+
+  <div class="question"><h3>10. Which word means "to help someone"?</h3>
+    <label><input type="radio" name="q10"> Ignore</label>
+    <label><input type="radio" name="q10"> Avoid</label>
+    <label><input type="radio" name="q10"> Support</label>
+    <label><input type="radio" name="q10"> Complain</label>
+  </div>
+
+  <div class="question"><h3>11. What does "journey" mean?</h3>
+    <label><input type="radio" name="q11"> A long trip</label>
+    <label><input type="radio" name="q11"> A type of food</label>
+    <label><input type="radio" name="q11"> A short walk</label>
+    <label><input type="radio" name="q11"> A kind of book</label>
+  </div>
+
+  <div class="question"><h3>12. Which word means "to make something known"?</h3>
+    <label><input type="radio" name="q12"> Announce</label>
+    <label><input type="radio" name="q12"> Hide</label>
+    <label><input type="radio" name="q12"> Forget</label>
+    <label><input type="radio" name="q12"> Discover</label>
+  </div>
+
+  <div class="question"><h3>13. What does "comfortable" mean?</h3>
+    <label><input type="radio" name="q13"> Fast and loud</label>
+    <label><input type="radio" name="q13"> Hard and painful</label>
+    <label><input type="radio" name="q13"> Cold and wet</label>
+    <label><input type="radio" name="q13"> Easy and pleasant</label>
+  </div>
+
+  <div class="question"><h3>14. Which word means "to look at something carefully"?</h3>
+    <label><input type="radio" name="q14"> Examine</label>
+    <label><input type="radio" name="q14"> Forget</label>
+    <label><input type="radio" name="q14"> Watch</label>
+    <label><input type="radio" name="q14"> Ignore</label>
+  </div>
+
+  <div class="question"><h3>15. What does "necessary" mean?</h3>
+    <label><input type="radio" name="q15"> Optional</label>
+    <label><input type="radio" name="q15"> Unwanted</label>
+    <label><input type="radio" name="q15"> Important and needed</label>
+    <label><input type="radio" name="q15"> Unusual</label>
+  </div>
+
+</body>
+</html>
